@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="plugin.video.opensourcehub" name="OpenSource Hub" version="0.3.1" provider-name="Albert Lamut">
+ <requires><import addon="xbmc.python" version="3.0.0" /></requires>
+ <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+ <extension point="xbmc.addon.metadata"><summary lang="en_GB">Open source news, videos and alternatives</summary><description lang="en_GB">Bilingual online directory of official open-source resources.</description><platform>all</platform><license>GPL-3.0-or-later</license><assets><icon>resources/icon.png</icon></assets></extension>
+</addon>
